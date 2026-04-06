@@ -1,0 +1,55 @@
+/* FULL SCREEN APP */
+.app {
+  min-height: 100vh;
+  width: 100%;
+  text-align: center;
+  padding-top: 20px;
+}
+
+/* LIGHT THEME */
+.light {
+  background-color: #ffffff;
+  color: #000;
+}
+
+/* DARK THEME */
+.dark {
+  background-color: #111;
+  color: #fff;
+}
+
+/* BUTTON */
+button {
+  padding: 8px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* PROFILE CONTAINER */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+/* UPLOAD BOX */
+.upload-box {
+  width: 200px;
+  height: 200px;
+  border: 2px dashed gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.profile-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid gray;
+  cursor: pointer;
+  border-radius: 10px;
+}
